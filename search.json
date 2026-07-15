@@ -1,0 +1,23 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Imagitz",
+    "section": "",
+    "text": "Desktop tools for Windows\n\nImagitz is a lightweight set of applications for viewing local images and working with live cameras.\n\nChoose only the tool you need. Both packages are portable and include everything needed to run without Python."
+  },
+  {
+    "objectID": "index.html#applications",
+    "href": "index.html#applications",
+    "title": "Imagitz",
+    "section": "Applications",
+    "text": "Applications\n\n\n\n\n\nImagitz Viewer\nOpen, zoom, pan, and browse local images. It can also be selected from Windows Open with for supported image files.\nView downloads on GitHub Releases\n\n\n\n\n\n\n\nImagitz Webcam\nPreview a webcam or capture card, choose its resolution and frame rate, and save PNG captures.\nView downloads on GitHub Releases"
+  },
+  {
+    "objectID": "index.html#installation",
+    "href": "index.html#installation",
+    "title": "Imagitz",
+    "section": "Installation",
+    "text": "Installation\n\nDownload and extract the ZIP for the application you need from GitHub Releases.\nOpen its .exe file.\nKeep the _internal folder beside the executable.\n\n\nWindows x64 packages are published manually through GitHub Releases."
+  }
+]
