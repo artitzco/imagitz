@@ -2,4 +2,4 @@ from bootstrap import run_console
 
 
 if __name__ == "__main__":
-    run_console("image_viewer")
+    run_console("webcam")

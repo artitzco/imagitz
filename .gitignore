@@ -26,4 +26,5 @@ pip-wheel-metadata/
 captures/
 build/
 dist/
+releases/
 *.spec

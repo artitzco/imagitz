@@ -1,4 +1,4 @@
-"""Webcam Capture application package."""
+"""Imagitz Webcam application package."""
 
 from .app import main
 

@@ -1,6 +1,6 @@
-# Visual Tools
+# Imagitz
 
-Minimal Python desktop applications for live webcam/capture-card preview, PNG image capture, and image viewing.
+Minimal Python desktop applications for image viewing and live webcam/capture-card preview with PNG capture.
 
 ## Environment
 
@@ -16,21 +16,25 @@ The virtual environment lives in `.venv/` and is not versioned. Dependencies are
 
 Both graphical launchers use the project's `.venv` automatically and start without a console window:
 
-- `launcher\open_webcam.pyw`: live webcam/capture-card preview and PNG capture.
-- `launcher\open_image_viewer.pyw`: image viewer.
+- `launcher\open_imagitz_viewer.pyw`: Imagitz Viewer.
+- `launcher\open_imagitz_webcam.pyw`: Imagitz Webcam for live webcam/capture-card preview and PNG capture.
 
 Terminal launchers are also available:
 
 ```powershell
-python launcher\start.py
-python launcher\start_image_viewer.py
+python launcher\start_imagitz_viewer.py
+python launcher\start_imagitz_webcam.py
 ```
 
-Windows executable packaging is intentionally deferred. The current supported launch path is the Python launcher above.
+## Portable Windows Packages
+
+The repository includes a repeatable PowerShell build script for portable Windows folders. See [Windows Portable Packages](docs/windows-packaging.md) for the build command, output layout, and distribution notes.
+
+The packaged Imagitz Viewer can be selected through Windows `Open with`; it receives the chosen image path automatically.
 
 Controls:
 
-### Webcam Capture
+### Imagitz Webcam
 
 - `Camera`: selects a webcam/capture device by DirectShow name. Use `Refresh cameras...` inside the same menu to reload the list.
 - `Resolution`: requests a preview resolution from the camera/capture device.
@@ -42,7 +46,7 @@ Controls:
 
 Note: the real resolution depends on what the device and driver expose. The app shows the resolution/FPS reported by OpenCV after applying the settings.
 
-### Image Viewer
+### Imagitz Viewer
 
 - `Open image`: selects a local image. You can also drag an image file into the window.
 - `Fit`: returns to the base view, using the available area without scrollbars or dragging.

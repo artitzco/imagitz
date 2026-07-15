@@ -41,7 +41,7 @@ CAPTURE_DIR = Path("captures")
 class WebcamApp(QWidget):
     def __init__(self) -> None:
         super().__init__()
-        self.setWindowTitle("Webcam Capture")
+        self.setWindowTitle("Imagitz Webcam")
         self.resize(960, 640)
 
         self.cap: cv2.VideoCapture | None = None

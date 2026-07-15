@@ -1,4 +1,4 @@
-"""Image Viewer application package."""
+"""Imagitz Viewer application package."""
 
 from .app import main
 

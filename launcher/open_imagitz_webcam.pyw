@@ -2,4 +2,4 @@ from bootstrap import run_gui
 
 
 if __name__ == "__main__":
-    run_gui("image_viewer", "Image Viewer")
+    run_gui("webcam", "Imagitz Webcam")

@@ -91,7 +91,7 @@ class ImageLoader(QObject):
 
 
 class ImageCanvas(QLabel):
-    def __init__(self, viewer: ImageViewerApp) -> None:
+    def __init__(self, viewer: ViewerApp) -> None:
         super().__init__("Open or drop an image")
         self.viewer = viewer
         self.drag_origin: QPoint | None = None
@@ -140,10 +140,10 @@ class ImageCanvas(QLabel):
         super().mouseReleaseEvent(event)
 
 
-class ImageViewerApp(QWidget):
+class ViewerApp(QWidget):
     def __init__(self) -> None:
         super().__init__()
-        self.setWindowTitle("Image Viewer")
+        self.setWindowTitle("Imagitz Viewer")
         self.resize(960, 640)
         self.setAcceptDrops(True)
 
@@ -534,8 +534,11 @@ class ImageViewerApp(QWidget):
 
 def main() -> None:
     app = QApplication.instance() or QApplication(sys.argv)
-    window = ImageViewerApp()
+    window = ViewerApp()
     window.show()
+    if len(sys.argv) > 1:
+        image_path = Path(sys.argv[1])
+        QTimer.singleShot(0, lambda: window.load_image(image_path))
     sys.exit(app.exec())
 
 
