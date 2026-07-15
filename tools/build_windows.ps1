@@ -58,11 +58,9 @@ try {
         throw "Could not build ImagitzWebcam."
     }
 
-    Compress-Archive -LiteralPath (Join-Path $outputDirectory "ImagitzViewer") -DestinationPath (Join-Path $outputDirectory "imagitz-viewer-windows-x64.zip") -Force
-    Compress-Archive -LiteralPath (Join-Path $outputDirectory "ImagitzWebcam") -DestinationPath (Join-Path $outputDirectory "imagitz-webcam-windows-x64.zip") -Force
 }
 finally {
     Pop-Location
 }
 
-Write-Host "Portable folders and ZIP files created in output\\windows."
+Write-Host "Portable application folders created in output\\windows."

@@ -1,0 +1,14 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+
+website:
+  title: "Imagitz"
+
+format:
+  html:
+    theme: cosmo
+    toc: false
+    css: styles.css

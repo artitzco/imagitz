@@ -1,0 +1,65 @@
+---
+title: "Imagitz"
+subtitle: "Windows tools for images and live cameras"
+---
+
+::: {.hero}
+
+::: {.eyebrow}
+Desktop tools for Windows
+:::
+
+Imagitz is a lightweight set of applications for viewing local images and
+working with live cameras.
+
+::: {.hero-note}
+Choose only the tool you need. Both packages are portable and include everything
+needed to run without Python.
+:::
+
+:::
+
+## Applications
+
+::: {.grid .app-grid}
+
+::: {.g-col-12 .g-col-md-6}
+::: {.app-card}
+
+<img class="app-icon" src="assets/viewer.svg" alt="Imagitz Viewer icon">
+
+### Imagitz Viewer
+
+Open, zoom, pan, and browse local images. It can also be selected from Windows
+**Open with** for supported image files.
+
+[View downloads on GitHub Releases](https://github.com/artitzco/imagitz/releases){.download-button}
+
+:::
+:::
+
+::: {.g-col-12 .g-col-md-6}
+::: {.app-card}
+
+<img class="app-icon" src="assets/webcam.svg" alt="Imagitz Webcam icon">
+
+### Imagitz Webcam
+
+Preview a webcam or capture card, choose its resolution and frame rate, and
+save PNG captures.
+
+[View downloads on GitHub Releases](https://github.com/artitzco/imagitz/releases){.download-button}
+
+:::
+:::
+:::
+
+## Installation
+
+1. Download and extract the ZIP for the application you need from GitHub Releases.
+2. Open its `.exe` file.
+3. Keep the `_internal` folder beside the executable.
+
+::: {.release-note}
+Windows x64 packages are published manually through GitHub Releases.
+:::

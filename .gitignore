@@ -27,4 +27,6 @@ captures/
 build/
 dist/
 output/
+docs/downloads/
+docs/_site/
 *.spec
