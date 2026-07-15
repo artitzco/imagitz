@@ -28,7 +28,9 @@ python launcher\start_imagitz_webcam.py
 
 ## Portable Windows Packages
 
-The repository includes a repeatable PowerShell build script for portable Windows folders. See [Windows Portable Packages](docs/windows-packaging.md) for the build command, output layout, and distribution notes.
+To install Imagitz without Python, download the ZIP for the required application from the repository's GitHub **Releases** page and extract it. Open the included `.exe` file; keep its `_internal` folder beside it.
+
+Maintainers can create the ZIP files with the repeatable PowerShell build script. See [Windows Portable Packages](docs/windows-packaging.md) for the build command and publication steps.
 
 The packaged Imagitz Viewer can be selected through Windows `Open with`; it receives the chosen image path automatically.
 

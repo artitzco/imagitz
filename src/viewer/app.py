@@ -30,7 +30,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from visual_ui import FullscreenController, apply_window_style, tool_button
+from visual_ui import FullscreenController, application_icon, apply_window_style, tool_button
 
 
 IMAGE_SUFFIXES = {".bmp", ".gif", ".jpeg", ".jpg", ".png", ".tif", ".tiff", ".webp"}
@@ -144,6 +144,7 @@ class ViewerApp(QWidget):
     def __init__(self) -> None:
         super().__init__()
         self.setWindowTitle("Imagitz Viewer")
+        self.setWindowIcon(application_icon("viewer"))
         self.resize(960, 640)
         self.setAcceptDrops(True)
 

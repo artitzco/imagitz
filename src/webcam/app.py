@@ -21,7 +21,7 @@ from PySide6.QtWidgets import (
     QWidget,
 )
 
-from visual_ui import FullscreenController, apply_window_style, tool_button
+from visual_ui import FullscreenController, application_icon, apply_window_style, tool_button
 
 
 REFRESH_CAMERAS = "__refresh_cameras__"
@@ -42,6 +42,7 @@ class WebcamApp(QWidget):
     def __init__(self) -> None:
         super().__init__()
         self.setWindowTitle("Imagitz Webcam")
+        self.setWindowIcon(application_icon("webcam"))
         self.resize(960, 640)
 
         self.cap: cv2.VideoCapture | None = None
